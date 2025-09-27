@@ -1,0 +1,6 @@
+body { font-family: Arial; display:flex; justify-content:center; padding:30px; }
+main { width:360px; text-align:center; }
+input { width:60%; padding:8px; }
+button { padding:8px 10px; margin-left:6px; }
+.card { background:#f3f4f6; padding:16px; border-radius:8px; min-height:120px; margin-top:12px; }
+img.weather-icon { width:80px; height:80px; }
